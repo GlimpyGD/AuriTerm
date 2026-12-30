@@ -1,36 +1,28 @@
-# AuriTerm
+# AuriTerm C++ Command Engine — 450-command edition
 
-A colorful, command driven terminal environment for Termux. You also need to get the Termux:API App in order to do stuff for phone.
-Example: termux-vibrate -d 1000
-Created by GlimpyGD
+A colorful, command-driven terminal environment for Termux.
 
-Note: if bot commands don't work then start with -bot in order to use the -bot commands
+Created by GlimpyGD.
 
-# Features
+## Command Engine
 
-AuriBot, a programmed assistant
-, ColorArt, colorful ASCII art
-, Demon Database, fictional entries
-, Corruption Engine, visual glitch effects
-, Diagnostics, system information
-, Settings, themes and preferences
-, Command Center, terminal commands
+This project provides a searchable reference registry for 450 distinct command entries, covering:
 
-# Installation
+- C++
+- Python
+- Java
+- C# / .NET
+- Termux and Shell
+- Git and GitHub
+- Build tools
+- Debugging
+- Web hosting and deployment
+- QR codes
 
-pkg update && pkg upgrade -y
-pkg install python git -y
-git clone https://github.com/GlimpyGD/AuriTerm.git
-cd AuriTerm
-python main.py
-pkg install termux-api -y
+## Termux API
 
-# Launch
+Install the Termux:API app to enable supported phone features.
 
-python main.py
+Example:
 
-Credits
-
-Created by Glimpy
-
-AuriTerm is an independent project. AuriOS OS is a separate project.
+    termux-vibrate -d 1000

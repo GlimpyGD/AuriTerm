@@ -1,0 +1,2768 @@
+{
+  "schema_version": 2,
+  "project": "AuriTerm",
+  "engine": "C++ command reference registry",
+  "registered_command_count": 450,
+  "groups": [
+    {
+      "id": "cpp",
+      "title": "C++",
+      "entries": [
+        {
+          "command": "g++ main.cpp -o main",
+          "description": "Compile one C++ source file.",
+          "usage": "g++ main.cpp -o main",
+          "example": "g++ main.cpp -o main"
+        },
+        {
+          "command": "g++ -std=c++17 main.cpp -o main",
+          "description": "Compile using C++17.",
+          "usage": "g++ -std=c++17 FILE -o OUTPUT",
+          "example": "g++ -std=c++17 main.cpp -o main"
+        },
+        {
+          "command": "g++ -std=c++20 main.cpp -o main",
+          "description": "Compile using C++20.",
+          "usage": "g++ -std=c++20 FILE -o OUTPUT",
+          "example": "g++ -std=c++20 main.cpp -o main"
+        },
+        {
+          "command": "g++ -Wall -Wextra main.cpp -o main",
+          "description": "Enable common compiler warnings.",
+          "usage": "g++ -Wall -Wextra FILE -o OUTPUT",
+          "example": "g++ -Wall -Wextra main.cpp -o main"
+        },
+        {
+          "command": "g++ -Werror main.cpp -o main",
+          "description": "Treat warnings as errors.",
+          "usage": "g++ -Werror FILE -o OUTPUT",
+          "example": "g++ -Werror main.cpp -o main"
+        },
+        {
+          "command": "g++ -O2 main.cpp -o main",
+          "description": "Build with optimization level 2.",
+          "usage": "g++ -O2 FILE -o OUTPUT",
+          "example": "g++ -O2 main.cpp -o main"
+        },
+        {
+          "command": "g++ -O3 main.cpp -o main",
+          "description": "Build with optimization level 3.",
+          "usage": "g++ -O3 FILE -o OUTPUT",
+          "example": "g++ -O3 main.cpp -o main"
+        },
+        {
+          "command": "g++ -g main.cpp -o main",
+          "description": "Include debugger symbols.",
+          "usage": "g++ -g FILE -o OUTPUT",
+          "example": "g++ -g main.cpp -o main"
+        },
+        {
+          "command": "clang++ main.cpp -o main",
+          "description": "Compile with Clang++.",
+          "usage": "clang++ FILE -o OUTPUT",
+          "example": "clang++ main.cpp -o main"
+        },
+        {
+          "command": "g++ -c utils.cpp -o utils.o",
+          "description": "Compile a source file to an object file.",
+          "usage": "g++ -c FILE -o OBJECT",
+          "example": "g++ -c utils.cpp -o utils.o"
+        },
+        {
+          "command": "g++ main.o utils.o -o app",
+          "description": "Link object files.",
+          "usage": "g++ OBJECTS -o OUTPUT",
+          "example": "g++ main.o utils.o -o app"
+        },
+        {
+          "command": "cmake -B build && cmake --build build",
+          "description": "Configure and build a CMake project.",
+          "usage": "cmake -B build && cmake --build build",
+          "example": "cmake -B build && cmake --build build"
+        },
+        {
+          "command": "make -j$(nproc)",
+          "description": "Build a Makefile project using available CPU cores.",
+          "usage": "make -jN",
+          "example": "make -j$(nproc)"
+        },
+        {
+          "command": "./main",
+          "description": "Run the compiled program.",
+          "usage": "./PROGRAM",
+          "example": "./main"
+        },
+        {
+          "command": "./main arg1 arg2",
+          "description": "Run the compiled program with command-line arguments.",
+          "usage": "./PROGRAM ARGUMENTS...",
+          "example": "./main arg1 arg2"
+        },
+        {
+          "command": "time ./main",
+          "description": "Measure program execution time.",
+          "usage": "time ./PROGRAM",
+          "example": "time ./main"
+        },
+        {
+          "command": "ldd ./main",
+          "description": "Show shared-library dependencies where supported.",
+          "usage": "ldd ./PROGRAM",
+          "example": "ldd ./main"
+        },
+        {
+          "command": "nm ./main",
+          "description": "List symbols in a binary.",
+          "usage": "nm FILE",
+          "example": "nm ./main"
+        },
+        {
+          "command": "strings ./main",
+          "description": "Print readable strings embedded in a binary.",
+          "usage": "strings FILE",
+          "example": "strings ./main"
+        },
+        {
+          "command": "g++ src/*.cpp -Iinclude -o app",
+          "description": "Compile multiple C++ files using a custom header directory.",
+          "usage": "g++ src/*.cpp -Iinclude -o app",
+          "example": "g++ src/*.cpp -Iinclude -o app"
+        },
+        {
+          "command": "gdb ./main",
+          "description": "Launch GDB for an executable.",
+          "usage": "gdb ./main",
+          "example": "gdb ./main"
+        },
+        {
+          "command": "gdb -ex run --args ./main arg1",
+          "description": "Start GDB and run the program with an argument.",
+          "usage": "gdb -ex run --args ./main arg1",
+          "example": "gdb -ex run --args ./main arg1"
+        },
+        {
+          "command": "valgrind --leak-check=full ./main",
+          "description": "Check for memory leaks and invalid memory access when Valgrind is available.",
+          "usage": "valgrind --leak-check=full ./main",
+          "example": "valgrind --leak-check=full ./main"
+        },
+        {
+          "command": "g++ -fsanitize=address -g main.cpp -o main",
+          "description": "Build with AddressSanitizer instrumentation.",
+          "usage": "g++ -fsanitize=address -g main.cpp -o main",
+          "example": "g++ -fsanitize=address -g main.cpp -o main"
+        },
+        {
+          "command": "g++ -fsanitize=undefined -g main.cpp -o main",
+          "description": "Build with UndefinedBehaviorSanitizer instrumentation.",
+          "usage": "g++ -fsanitize=undefined -g main.cpp -o main",
+          "example": "g++ -fsanitize=undefined -g main.cpp -o main"
+        },
+        {
+          "command": "clang++ -std=c++11 main.cpp -o main",
+          "description": "Compile with select the C++11 language standard.",
+          "usage": "clang++ -std=c++11 SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -std=c++11 main.cpp -o main"
+        },
+        {
+          "command": "clang++ -std=c++14 main.cpp -o main",
+          "description": "Compile with select the C++14 language standard.",
+          "usage": "clang++ -std=c++14 SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -std=c++14 main.cpp -o main"
+        },
+        {
+          "command": "clang++ -std=c++23 main.cpp -o main",
+          "description": "Compile with select the C++23 language standard.",
+          "usage": "clang++ -std=c++23 SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -std=c++23 main.cpp -o main"
+        },
+        {
+          "command": "clang++ -pedantic main.cpp -o main",
+          "description": "Compile with enable strict ISO diagnostics.",
+          "usage": "clang++ -pedantic SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -pedantic main.cpp -o main"
+        },
+        {
+          "command": "clang++ -pedantic-errors main.cpp -o main",
+          "description": "Compile with treat pedantic diagnostics as errors.",
+          "usage": "clang++ -pedantic-errors SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -pedantic-errors main.cpp -o main"
+        },
+        {
+          "command": "clang++ -Wshadow main.cpp -o main",
+          "description": "Compile with warn about variable shadowing.",
+          "usage": "clang++ -Wshadow SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -Wshadow main.cpp -o main"
+        },
+        {
+          "command": "clang++ -Wconversion main.cpp -o main",
+          "description": "Compile with warn about implicit conversions.",
+          "usage": "clang++ -Wconversion SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -Wconversion main.cpp -o main"
+        },
+        {
+          "command": "clang++ -Wsign-conversion main.cpp -o main",
+          "description": "Compile with warn about signed/unsigned conversions.",
+          "usage": "clang++ -Wsign-conversion SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -Wsign-conversion main.cpp -o main"
+        },
+        {
+          "command": "clang++ -Wextra main.cpp -o main",
+          "description": "Compile with enable extra warnings.",
+          "usage": "clang++ -Wextra SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -Wextra main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fno-exceptions main.cpp -o main",
+          "description": "Compile with disable C++ exception support.",
+          "usage": "clang++ -fno-exceptions SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fno-exceptions main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fno-rtti main.cpp -o main",
+          "description": "Compile with disable run-time type information.",
+          "usage": "clang++ -fno-rtti SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fno-rtti main.cpp -o main"
+        },
+        {
+          "command": "clang++ -pthread main.cpp -o main",
+          "description": "Compile with enable POSIX thread support.",
+          "usage": "clang++ -pthread SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -pthread main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fPIC main.cpp -o main",
+          "description": "Compile with generate position-independent code.",
+          "usage": "clang++ -fPIC SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fPIC main.cpp -o main"
+        },
+        {
+          "command": "clang++ -shared main.cpp -o main",
+          "description": "Compile with build a shared library.",
+          "usage": "clang++ -shared SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -shared main.cpp -o main"
+        },
+        {
+          "command": "clang++ -static main.cpp -o main",
+          "description": "Compile with request static linking.",
+          "usage": "clang++ -static SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -static main.cpp -o main"
+        },
+        {
+          "command": "clang++ -O0 main.cpp -o main",
+          "description": "Compile with disable optimization.",
+          "usage": "clang++ -O0 SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -O0 main.cpp -o main"
+        },
+        {
+          "command": "clang++ -Og main.cpp -o main",
+          "description": "Compile with optimize for debugging.",
+          "usage": "clang++ -Og SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -Og main.cpp -o main"
+        },
+        {
+          "command": "clang++ -g3 main.cpp -o main",
+          "description": "Compile with include maximum common debug detail.",
+          "usage": "clang++ -g3 SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -g3 main.cpp -o main"
+        },
+        {
+          "command": "clang++ -DNDEBUG main.cpp -o main",
+          "description": "Compile with define NDEBUG for release builds.",
+          "usage": "clang++ -DNDEBUG SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -DNDEBUG main.cpp -o main"
+        },
+        {
+          "command": "clang++ -DDEBUG main.cpp -o main",
+          "description": "Compile with define a DEBUG macro.",
+          "usage": "clang++ -DDEBUG SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -DDEBUG main.cpp -o main"
+        },
+        {
+          "command": "clang++ -MMD -MP main.cpp -o main",
+          "description": "Compile with generate header dependency files.",
+          "usage": "clang++ -MMD -MP SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -MMD -MP main.cpp -o main"
+        },
+        {
+          "command": "clang++ -save-temps main.cpp -o main",
+          "description": "Compile with keep compiler intermediate files.",
+          "usage": "clang++ -save-temps SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -save-temps main.cpp -o main"
+        },
+        {
+          "command": "clang++ -v main.cpp -o main",
+          "description": "Compile with show compiler toolchain details.",
+          "usage": "clang++ -v SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -v main.cpp -o main"
+        },
+        {
+          "command": "clang++ -### main.cpp -o main",
+          "description": "Compile with print compiler commands without running them.",
+          "usage": "clang++ -### SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -### main.cpp -o main"
+        },
+        {
+          "command": "clang++ -E main.cpp -o main",
+          "description": "Compile with run the preprocessor only.",
+          "usage": "clang++ -E SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -E main.cpp -o main"
+        },
+        {
+          "command": "clang++ -S main.cpp -o main",
+          "description": "Compile with compile to assembly without assembling.",
+          "usage": "clang++ -S SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -S main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fsyntax-only main.cpp -o main",
+          "description": "Compile with check syntax without producing output.",
+          "usage": "clang++ -fsyntax-only SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fsyntax-only main.cpp -o main"
+        },
+        {
+          "command": "clang++ -stdlib=libc++ main.cpp -o main",
+          "description": "Compile with select the libc++ standard library.",
+          "usage": "clang++ -stdlib=libc++ SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -stdlib=libc++ main.cpp -o main"
+        },
+        {
+          "command": "clang++ -stdlib=libstdc++ main.cpp -o main",
+          "description": "Compile with select the GNU standard library.",
+          "usage": "clang++ -stdlib=libstdc++ SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -stdlib=libstdc++ main.cpp -o main"
+        },
+        {
+          "command": "clang++ -march=native main.cpp -o main",
+          "description": "Compile with optimize for the current CPU.",
+          "usage": "clang++ -march=native SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -march=native main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fstack-protector-strong main.cpp -o main",
+          "description": "Compile with enable stack protection.",
+          "usage": "clang++ -fstack-protector-strong SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fstack-protector-strong main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fvisibility=hidden main.cpp -o main",
+          "description": "Compile with hide symbols by default.",
+          "usage": "clang++ -fvisibility=hidden SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fvisibility=hidden main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fno-omit-frame-pointer main.cpp -o main",
+          "description": "Compile with keep frame pointers for profiling.",
+          "usage": "clang++ -fno-omit-frame-pointer SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fno-omit-frame-pointer main.cpp -o main"
+        },
+        {
+          "command": "clang++ -flto main.cpp -o main",
+          "description": "Compile with enable link-time optimization.",
+          "usage": "clang++ -flto SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -flto main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fopenmp main.cpp -o main",
+          "description": "Compile with enable OpenMP support.",
+          "usage": "clang++ -fopenmp SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fopenmp main.cpp -o main"
+        },
+        {
+          "command": "clang++ -fcoroutines main.cpp -o main",
+          "description": "Compile with enable coroutine support where supported.",
+          "usage": "clang++ -fcoroutines SOURCE.cpp -o OUTPUT",
+          "example": "clang++ -fcoroutines main.cpp -o main"
+        },
+        {
+          "command": "ar rcs libauri.a utils.o",
+          "description": "Create or update a static library archive.",
+          "usage": "ar rcs libauri.a utils.o",
+          "example": "ar rcs libauri.a utils.o"
+        },
+        {
+          "command": "ranlib libauri.a",
+          "description": "Refresh the symbol index of a static archive.",
+          "usage": "ranlib libauri.a",
+          "example": "ranlib libauri.a"
+        },
+        {
+          "command": "objdump -d ./main",
+          "description": "Disassemble an executable.",
+          "usage": "objdump -d ./main",
+          "example": "objdump -d ./main"
+        },
+        {
+          "command": "readelf -h ./main",
+          "description": "Inspect ELF header information.",
+          "usage": "readelf -h ./main",
+          "example": "readelf -h ./main"
+        },
+        {
+          "command": "readelf -S ./main",
+          "description": "List ELF sections.",
+          "usage": "readelf -S ./main",
+          "example": "readelf -S ./main"
+        },
+        {
+          "command": "size -A ./main",
+          "description": "Show section sizes in a binary.",
+          "usage": "size -A ./main",
+          "example": "size -A ./main"
+        },
+        {
+          "command": "addr2line -e ./main 0xADDRESS",
+          "description": "Map an address to source location when debug info exists.",
+          "usage": "addr2line -e ./main 0xADDRESS",
+          "example": "addr2line -e ./main 0xADDRESS"
+        },
+        {
+          "command": "c++filt _Z...",
+          "description": "Demangle a C++ symbol name.",
+          "usage": "c++filt _Z...",
+          "example": "c++filt _Z..."
+        },
+        {
+          "command": "clang-tidy src/*.cpp -- -Iinclude",
+          "description": "Run Clang-Tidy static analysis.",
+          "usage": "clang-tidy src/*.cpp -- -Iinclude",
+          "example": "clang-tidy src/*.cpp -- -Iinclude"
+        },
+        {
+          "command": "clang-format --dry-run --Werror src/*.cpp",
+          "description": "Check C++ formatting without changing files.",
+          "usage": "clang-format --dry-run --Werror src/*.cpp",
+          "example": "clang-format --dry-run --Werror src/*.cpp"
+        },
+        {
+          "command": "clang-format -i src/*.cpp",
+          "description": "Format C++ source files in place.",
+          "usage": "clang-format -i src/*.cpp",
+          "example": "clang-format -i src/*.cpp"
+        },
+        {
+          "command": "cppcheck --enable=warning,style src/",
+          "description": "Run Cppcheck static analysis.",
+          "usage": "cppcheck --enable=warning,style src/",
+          "example": "cppcheck --enable=warning,style src/"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "title": "Python",
+      "entries": [
+        {
+          "command": "python main.py",
+          "description": "Run a Python script.",
+          "usage": "python FILE.py",
+          "example": "python main.py"
+        },
+        {
+          "command": "python -u main.py",
+          "description": "Run with unbuffered output.",
+          "usage": "python -u FILE.py",
+          "example": "python -u main.py"
+        },
+        {
+          "command": "python -i main.py",
+          "description": "Run a script then enter interactive mode.",
+          "usage": "python -i FILE.py",
+          "example": "python -i main.py"
+        },
+        {
+          "command": "python -m http.server 8080",
+          "description": "Start a local HTTP server in the current folder.",
+          "usage": "python -m http.server PORT",
+          "example": "python -m http.server 8080"
+        },
+        {
+          "command": "python -m json.tool data.json",
+          "description": "Format and validate JSON.",
+          "usage": "python -m json.tool FILE",
+          "example": "python -m json.tool data.json"
+        },
+        {
+          "command": "python -m venv venv",
+          "description": "Create a virtual environment.",
+          "usage": "python -m venv DIRECTORY",
+          "example": "python -m venv venv"
+        },
+        {
+          "command": "source venv/bin/activate",
+          "description": "Activate a virtual environment in bash-compatible shells.",
+          "usage": "source VENV/bin/activate",
+          "example": "source venv/bin/activate"
+        },
+        {
+          "command": "deactivate",
+          "description": "Exit the active virtual environment.",
+          "usage": "deactivate",
+          "example": "deactivate"
+        },
+        {
+          "command": "pip install -r requirements.txt",
+          "description": "Install dependencies from a requirements file.",
+          "usage": "pip install -r FILE",
+          "example": "pip install -r requirements.txt"
+        },
+        {
+          "command": "pip freeze > requirements.txt",
+          "description": "Write installed packages to a requirements file.",
+          "usage": "pip freeze > FILE",
+          "example": "pip freeze > requirements.txt"
+        },
+        {
+          "command": "pip list --outdated",
+          "description": "List installed packages with newer versions.",
+          "usage": "pip list --outdated",
+          "example": "pip list --outdated"
+        },
+        {
+          "command": "python -m pdb main.py",
+          "description": "Run the built-in Python debugger.",
+          "usage": "python -m pdb FILE.py",
+          "example": "python -m pdb main.py"
+        },
+        {
+          "command": "python -m cProfile -s time main.py",
+          "description": "Profile execution time by function.",
+          "usage": "python -m cProfile -s time FILE.py",
+          "example": "python -m cProfile -s time main.py"
+        },
+        {
+          "command": "python -m py_compile main.py",
+          "description": "Check Python syntax by compiling bytecode.",
+          "usage": "python -m py_compile FILE.py",
+          "example": "python -m py_compile main.py"
+        },
+        {
+          "command": "python -m unittest discover",
+          "description": "Discover and run unittest tests.",
+          "usage": "python -m unittest discover",
+          "example": "python -m unittest discover"
+        },
+        {
+          "command": "pytest -v",
+          "description": "Run pytest with verbose output.",
+          "usage": "pytest -v",
+          "example": "pytest -v"
+        },
+        {
+          "command": "black .",
+          "description": "Format Python files with Black if installed.",
+          "usage": "black PATH",
+          "example": "black ."
+        },
+        {
+          "command": "mypy main.py",
+          "description": "Run static type checking if mypy is installed.",
+          "usage": "mypy FILE.py",
+          "example": "mypy main.py"
+        },
+        {
+          "command": "python -c \"import sys; print(sys.version)\"",
+          "description": "Print the active Python version from an inline command.",
+          "usage": "python -c \"import sys; print(sys.version)\"",
+          "example": "python -c \"import sys; print(sys.version)\""
+        },
+        {
+          "command": "pip install --upgrade pip",
+          "description": "Upgrade pip in the active Python environment.",
+          "usage": "python -m pip install --upgrade pip",
+          "example": "pip install --upgrade pip"
+        },
+        {
+          "command": "pip cache purge",
+          "description": "Clear pip’s local download and wheel cache.",
+          "usage": "pip cache purge",
+          "example": "pip cache purge"
+        },
+        {
+          "command": "flake8 .",
+          "description": "Check Python files for style issues when flake8 is installed.",
+          "usage": "flake8 .",
+          "example": "flake8 ."
+        },
+        {
+          "command": "python -Wd main.py",
+          "description": "Run a script while displaying deprecation and runtime warnings.",
+          "usage": "python -Wd main.py",
+          "example": "python -Wd main.py"
+        },
+        {
+          "command": "python --version",
+          "description": "Print the active Python version.",
+          "usage": "python --version",
+          "example": "python --version"
+        },
+        {
+          "command": "python -m pip --version",
+          "description": "Show pip version and interpreter path.",
+          "usage": "python -m pip --version",
+          "example": "python -m pip --version"
+        },
+        {
+          "command": "python -m site",
+          "description": "Display Python site and package paths.",
+          "usage": "python -m site",
+          "example": "python -m site"
+        },
+        {
+          "command": "python -m ensurepip --upgrade",
+          "description": "Bootstrap or update pip where ensurepip is available.",
+          "usage": "python -m ensurepip --upgrade",
+          "example": "python -m ensurepip --upgrade"
+        },
+        {
+          "command": "python -m compileall .",
+          "description": "Compile Python files under the current directory.",
+          "usage": "python -m compileall .",
+          "example": "python -m compileall ."
+        },
+        {
+          "command": "python -m doctest -v module.py",
+          "description": "Run doctests in a module.",
+          "usage": "python -m doctest -v module.py",
+          "example": "python -m doctest -v module.py"
+        },
+        {
+          "command": "python -m unittest -v",
+          "description": "Run unittest tests verbosely.",
+          "usage": "python -m unittest -v",
+          "example": "python -m unittest -v"
+        },
+        {
+          "command": "python -m unittest discover -s tests -p \"test_*.py\"",
+          "description": "Discover tests in the tests directory.",
+          "usage": "python -m unittest discover -s tests -p \"test_*.py\"",
+          "example": "python -m unittest discover -s tests -p \"test_*.py\""
+        },
+        {
+          "command": "python -m pdb -c continue main.py",
+          "description": "Start pdb and continue execution.",
+          "usage": "python -m pdb -c continue main.py",
+          "example": "python -m pdb -c continue main.py"
+        },
+        {
+          "command": "python -m cProfile -o profile.prof main.py",
+          "description": "Save profiling data to a file.",
+          "usage": "python -m cProfile -o profile.prof main.py",
+          "example": "python -m cProfile -o profile.prof main.py"
+        },
+        {
+          "command": "python -m pstats profile.prof",
+          "description": "Open the profiling statistics browser.",
+          "usage": "python -m pstats profile.prof",
+          "example": "python -m pstats profile.prof"
+        },
+        {
+          "command": "python -m http.server 8000 --directory public",
+          "description": "Serve a public directory locally.",
+          "usage": "python -m http.server 8000 --directory public",
+          "example": "python -m http.server 8000 --directory public"
+        },
+        {
+          "command": "python -m zipfile -c app.zip src/",
+          "description": "Create a ZIP archive from a directory.",
+          "usage": "python -m zipfile -c app.zip src/",
+          "example": "python -m zipfile -c app.zip src/"
+        },
+        {
+          "command": "python -m zipfile -l app.zip",
+          "description": "List the contents of a ZIP archive.",
+          "usage": "python -m zipfile -l app.zip",
+          "example": "python -m zipfile -l app.zip"
+        },
+        {
+          "command": "python -m zipfile -e app.zip extracted/",
+          "description": "Extract a ZIP archive.",
+          "usage": "python -m zipfile -e app.zip extracted/",
+          "example": "python -m zipfile -e app.zip extracted/"
+        },
+        {
+          "command": "python -m base64 image.png",
+          "description": "Encode a file as Base64 text.",
+          "usage": "python -m base64 image.png",
+          "example": "python -m base64 image.png"
+        },
+        {
+          "command": "python -m timeit \"sum(range(1000))\"",
+          "description": "Benchmark a short Python expression.",
+          "usage": "python -m timeit \"sum(range(1000))\"",
+          "example": "python -m timeit \"sum(range(1000))\""
+        },
+        {
+          "command": "python -m tokenize main.py",
+          "description": "Display Python tokenization.",
+          "usage": "python -m tokenize main.py",
+          "example": "python -m tokenize main.py"
+        },
+        {
+          "command": "python -m dis main.py",
+          "description": "Disassemble Python bytecode.",
+          "usage": "python -m dis main.py",
+          "example": "python -m dis main.py"
+        },
+        {
+          "command": "python -m sysconfig",
+          "description": "Show Python build configuration.",
+          "usage": "python -m sysconfig",
+          "example": "python -m sysconfig"
+        },
+        {
+          "command": "python -m pip check",
+          "description": "Check installed packages for broken requirements.",
+          "usage": "python -m pip check",
+          "example": "python -m pip check"
+        },
+        {
+          "command": "python -m pip show requests",
+          "description": "Show metadata for an installed package.",
+          "usage": "python -m pip show requests",
+          "example": "python -m pip show requests"
+        },
+        {
+          "command": "python -m pip install pytest",
+          "description": "Install pytest in the active environment.",
+          "usage": "python -m pip install pytest",
+          "example": "python -m pip install pytest"
+        },
+        {
+          "command": "python -m pip install ruff",
+          "description": "Install the Ruff linter.",
+          "usage": "python -m pip install ruff",
+          "example": "python -m pip install ruff"
+        },
+        {
+          "command": "ruff check .",
+          "description": "Lint Python source with Ruff.",
+          "usage": "ruff check .",
+          "example": "ruff check ."
+        },
+        {
+          "command": "ruff format .",
+          "description": "Format Python source with Ruff.",
+          "usage": "ruff format .",
+          "example": "ruff format ."
+        },
+        {
+          "command": "isort .",
+          "description": "Sort Python imports.",
+          "usage": "isort .",
+          "example": "isort ."
+        },
+        {
+          "command": "coverage run -m pytest",
+          "description": "Run tests while collecting coverage.",
+          "usage": "coverage run -m pytest",
+          "example": "coverage run -m pytest"
+        },
+        {
+          "command": "coverage report -m",
+          "description": "Print a coverage report.",
+          "usage": "coverage report -m",
+          "example": "coverage report -m"
+        },
+        {
+          "command": "coverage html",
+          "description": "Generate an HTML coverage report.",
+          "usage": "coverage html",
+          "example": "coverage html"
+        },
+        {
+          "command": "tox",
+          "description": "Run configured test environments with tox.",
+          "usage": "tox",
+          "example": "tox"
+        },
+        {
+          "command": "pre-commit run --all-files",
+          "description": "Run configured pre-commit hooks.",
+          "usage": "pre-commit run --all-files",
+          "example": "pre-commit run --all-files"
+        },
+        {
+          "command": "pip-audit",
+          "description": "Audit installed Python packages for known advisories.",
+          "usage": "pip-audit",
+          "example": "pip-audit"
+        },
+        {
+          "command": "python -X dev main.py",
+          "description": "Run Python in development mode.",
+          "usage": "python -X dev main.py",
+          "example": "python -X dev main.py"
+        },
+        {
+          "command": "python -X tracemalloc main.py",
+          "description": "Enable Python memory allocation tracing.",
+          "usage": "python -X tracemalloc main.py",
+          "example": "python -X tracemalloc main.py"
+        },
+        {
+          "command": "python -X faulthandler main.py",
+          "description": "Enable fault handler tracebacks.",
+          "usage": "python -X faulthandler main.py",
+          "example": "python -X faulthandler main.py"
+        },
+        {
+          "command": "python -m tkinter",
+          "description": "Check Tkinter availability by opening its demo window.",
+          "usage": "python -m tkinter",
+          "example": "python -m tkinter"
+        },
+        {
+          "command": "python -m pip cache info",
+          "description": "Show pip cache statistics.",
+          "usage": "python -m pip cache info",
+          "example": "python -m pip cache info"
+        },
+        {
+          "command": "python -m pip download -r requirements.txt -d wheels/",
+          "description": "Download dependencies without installing them.",
+          "usage": "python -m pip download -r requirements.txt -d wheels/",
+          "example": "python -m pip download -r requirements.txt -d wheels/"
+        },
+        {
+          "command": "python -m pip install --no-deps PACKAGE",
+          "description": "Install a package without its dependencies.",
+          "usage": "python -m pip install --no-deps PACKAGE",
+          "example": "python -m pip install --no-deps PACKAGE"
+        },
+        {
+          "command": "python -m pip uninstall PACKAGE",
+          "description": "Uninstall a Python package.",
+          "usage": "python -m pip uninstall PACKAGE",
+          "example": "python -m pip uninstall PACKAGE"
+        },
+        {
+          "command": "python -m pip list --format=json",
+          "description": "List installed packages as JSON.",
+          "usage": "python -m pip list --format=json",
+          "example": "python -m pip list --format=json"
+        },
+        {
+          "command": "python -m pip freeze --all",
+          "description": "Export all installed Python packages.",
+          "usage": "python -m pip freeze --all",
+          "example": "python -m pip freeze --all"
+        },
+        {
+          "command": "python -m venv --clear .venv",
+          "description": "Recreate a virtual environment directory.",
+          "usage": "python -m venv --clear .venv",
+          "example": "python -m venv --clear .venv"
+        },
+        {
+          "command": "python -m venv --upgrade .venv",
+          "description": "Upgrade a virtual environment in place.",
+          "usage": "python -m venv --upgrade .venv",
+          "example": "python -m venv --upgrade .venv"
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "title": "Java",
+      "entries": [
+        {
+          "command": "javac Main.java",
+          "description": "Compile a Java source file.",
+          "usage": "javac FILE.java",
+          "example": "javac Main.java"
+        },
+        {
+          "command": "javac -d bin src/*.java",
+          "description": "Compile Java sources into an output directory.",
+          "usage": "javac -d OUT SOURCES",
+          "example": "javac -d bin src/*.java"
+        },
+        {
+          "command": "javac -Xlint:all Main.java",
+          "description": "Enable recommended compiler warnings.",
+          "usage": "javac -Xlint:all FILE.java",
+          "example": "javac -Xlint:all Main.java"
+        },
+        {
+          "command": "jar cvf app.jar -C bin .",
+          "description": "Package compiled classes into a JAR.",
+          "usage": "jar cvf ARCHIVE -C DIRECTORY .",
+          "example": "jar cvf app.jar -C bin ."
+        },
+        {
+          "command": "jar cfe app.jar Main -C bin .",
+          "description": "Create an executable JAR with a main class.",
+          "usage": "jar cfe ARCHIVE MAINCLASS -C DIRECTORY .",
+          "example": "jar cfe app.jar Main -C bin ."
+        },
+        {
+          "command": "mvn clean package",
+          "description": "Clean and package a Maven project.",
+          "usage": "mvn clean package",
+          "example": "mvn clean package"
+        },
+        {
+          "command": "gradle build",
+          "description": "Build a Gradle project.",
+          "usage": "gradle build",
+          "example": "gradle build"
+        },
+        {
+          "command": "java Main",
+          "description": "Run a compiled Java class.",
+          "usage": "java CLASS",
+          "example": "java Main"
+        },
+        {
+          "command": "java -jar app.jar",
+          "description": "Run an executable JAR.",
+          "usage": "java -jar ARCHIVE.jar",
+          "example": "java -jar app.jar"
+        },
+        {
+          "command": "java -ea Main",
+          "description": "Enable Java assertions.",
+          "usage": "java -ea CLASS",
+          "example": "java -ea Main"
+        },
+        {
+          "command": "javap -c Main",
+          "description": "Disassemble Java bytecode.",
+          "usage": "javap -c CLASS",
+          "example": "javap -c Main"
+        },
+        {
+          "command": "javap -p Main",
+          "description": "Show class members including private members.",
+          "usage": "javap -p CLASS",
+          "example": "javap -p Main"
+        },
+        {
+          "command": "jar tf app.jar",
+          "description": "List files in a JAR archive.",
+          "usage": "jar tf ARCHIVE.jar",
+          "example": "jar tf app.jar"
+        },
+        {
+          "command": "jshell",
+          "description": "Launch the Java interactive shell.",
+          "usage": "jshell",
+          "example": "jshell"
+        },
+        {
+          "command": "jdb Main",
+          "description": "Launch the Java debugger.",
+          "usage": "jdb CLASS",
+          "example": "jdb Main"
+        },
+        {
+          "command": "jps -l",
+          "description": "List Java processes and main classes.",
+          "usage": "jps -l",
+          "example": "jps -l"
+        },
+        {
+          "command": "java -verbose:gc Main",
+          "description": "Log garbage collection activity.",
+          "usage": "java -verbose:gc CLASS",
+          "example": "java -verbose:gc Main"
+        },
+        {
+          "command": "javac -cp lib/*:. Main.java",
+          "description": "Compile with external JAR files and the current directory on the classpath.",
+          "usage": "javac -cp lib/*:. Main.java",
+          "example": "javac -cp lib/*:. Main.java"
+        },
+        {
+          "command": "java -cp bin Main",
+          "description": "Run a class from a custom output directory.",
+          "usage": "java -cp bin Main",
+          "example": "java -cp bin Main"
+        },
+        {
+          "command": "java -Xmx512m -Xms128m Main",
+          "description": "Set initial and maximum JVM heap sizes.",
+          "usage": "java -Xmx512m -Xms128m Main",
+          "example": "java -Xmx512m -Xms128m Main"
+        },
+        {
+          "command": "javac -g Main.java",
+          "description": "Compile Java source with debugging information.",
+          "usage": "javac -g Main.java",
+          "example": "javac -g Main.java"
+        },
+        {
+          "command": "jstack <pid>",
+          "description": "Print thread stack traces for a running JVM process.",
+          "usage": "jstack <pid>",
+          "example": "jstack <pid>"
+        },
+        {
+          "command": "jstat -gc <pid> 1000",
+          "description": "Sample garbage-collection statistics every second.",
+          "usage": "jstat -gc <pid> 1000",
+          "example": "jstat -gc <pid> 1000"
+        },
+        {
+          "command": "jmap -histo <pid>",
+          "description": "Display a histogram of objects in a JVM heap.",
+          "usage": "jmap -histo <pid>",
+          "example": "jmap -histo <pid>"
+        },
+        {
+          "command": "jcmd <pid> VM.version",
+          "description": "Query the JVM version for a running process.",
+          "usage": "jcmd <pid> VM.version",
+          "example": "jcmd <pid> VM.version"
+        },
+        {
+          "command": "java -version",
+          "description": "Print Java runtime version.",
+          "usage": "java -version",
+          "example": "java -version"
+        },
+        {
+          "command": "javac -version",
+          "description": "Print Java compiler version.",
+          "usage": "javac -version",
+          "example": "javac -version"
+        },
+        {
+          "command": "java -XshowSettings:properties -version",
+          "description": "Show JVM system properties.",
+          "usage": "java -XshowSettings:properties -version",
+          "example": "java -XshowSettings:properties -version"
+        },
+        {
+          "command": "java -XshowSettings:vm -version",
+          "description": "Show JVM memory and VM settings.",
+          "usage": "java -XshowSettings:vm -version",
+          "example": "java -XshowSettings:vm -version"
+        },
+        {
+          "command": "java -XX:+PrintCommandLineFlags -version",
+          "description": "Print selected JVM command-line flags.",
+          "usage": "java -XX:+PrintCommandLineFlags -version",
+          "example": "java -XX:+PrintCommandLineFlags -version"
+        },
+        {
+          "command": "java -Xlog:gc Main",
+          "description": "Log garbage collection using unified JVM logging.",
+          "usage": "java -Xlog:gc Main",
+          "example": "java -Xlog:gc Main"
+        },
+        {
+          "command": "java -Xlog:class+load=info Main",
+          "description": "Log class loading.",
+          "usage": "java -Xlog:class+load=info Main",
+          "example": "java -Xlog:class+load=info Main"
+        },
+        {
+          "command": "java -Xlog:class+unload=info Main",
+          "description": "Log class unloading.",
+          "usage": "java -Xlog:class+unload=info Main",
+          "example": "java -Xlog:class+unload=info Main"
+        },
+        {
+          "command": "java -XX:+HeapDumpOnOutOfMemoryError Main",
+          "description": "Request a heap dump on out-of-memory errors.",
+          "usage": "java -XX:+HeapDumpOnOutOfMemoryError Main",
+          "example": "java -XX:+HeapDumpOnOutOfMemoryError Main"
+        },
+        {
+          "command": "java -Dapp.mode=debug Main",
+          "description": "Set an application system property.",
+          "usage": "java -Dapp.mode=debug Main",
+          "example": "java -Dapp.mode=debug Main"
+        },
+        {
+          "command": "java -Dfile.encoding=UTF-8 Main",
+          "description": "Set the default file encoding.",
+          "usage": "java -Dfile.encoding=UTF-8 Main",
+          "example": "java -Dfile.encoding=UTF-8 Main"
+        },
+        {
+          "command": "java --enable-preview Main",
+          "description": "Run with preview language features when supported.",
+          "usage": "java --enable-preview Main",
+          "example": "java --enable-preview Main"
+        },
+        {
+          "command": "javac --release 17 Main.java",
+          "description": "Compile against the Java 17 API and language level.",
+          "usage": "javac --release 17 Main.java",
+          "example": "javac --release 17 Main.java"
+        },
+        {
+          "command": "javac -encoding UTF-8 Main.java",
+          "description": "Compile source using UTF-8 encoding.",
+          "usage": "javac -encoding UTF-8 Main.java",
+          "example": "javac -encoding UTF-8 Main.java"
+        },
+        {
+          "command": "javac -parameters Main.java",
+          "description": "Store method parameter names in class files.",
+          "usage": "javac -parameters Main.java",
+          "example": "javac -parameters Main.java"
+        },
+        {
+          "command": "javac -deprecation Main.java",
+          "description": "Show deprecated API usage.",
+          "usage": "javac -deprecation Main.java",
+          "example": "javac -deprecation Main.java"
+        },
+        {
+          "command": "javac -verbose Main.java",
+          "description": "Show detailed compiler activity.",
+          "usage": "javac -verbose Main.java",
+          "example": "javac -verbose Main.java"
+        },
+        {
+          "command": "javac -d out $(find src -name \"*.java\")",
+          "description": "Compile all Java source files into an output directory.",
+          "usage": "javac -d out $(find src -name \"*.java\")",
+          "example": "javac -d out $(find src -name \"*.java\")"
+        },
+        {
+          "command": "jar --version",
+          "description": "Print the JAR tool version.",
+          "usage": "jar --version",
+          "example": "jar --version"
+        },
+        {
+          "command": "jar --list --file app.jar",
+          "description": "List JAR archive contents.",
+          "usage": "jar --list --file app.jar",
+          "example": "jar --list --file app.jar"
+        },
+        {
+          "command": "jar --extract --file app.jar",
+          "description": "Extract a JAR archive.",
+          "usage": "jar --extract --file app.jar",
+          "example": "jar --extract --file app.jar"
+        },
+        {
+          "command": "jar --create --file app.jar -C out .",
+          "description": "Create a JAR from compiled output.",
+          "usage": "jar --create --file app.jar -C out .",
+          "example": "jar --create --file app.jar -C out ."
+        },
+        {
+          "command": "jdeps app.jar",
+          "description": "Analyze dependencies of a JAR.",
+          "usage": "jdeps app.jar",
+          "example": "jdeps app.jar"
+        },
+        {
+          "command": "jdeprscan app.jar",
+          "description": "Scan for use of deprecated Java APIs.",
+          "usage": "jdeprscan app.jar",
+          "example": "jdeprscan app.jar"
+        },
+        {
+          "command": "jlink --list-plugins",
+          "description": "List available custom-runtime image plugins.",
+          "usage": "jlink --list-plugins",
+          "example": "jlink --list-plugins"
+        },
+        {
+          "command": "jmod list java.base.jmod",
+          "description": "List contents of a JMOD file.",
+          "usage": "jmod list java.base.jmod",
+          "example": "jmod list java.base.jmod"
+        },
+        {
+          "command": "jshell --feedback concise",
+          "description": "Launch JShell with concise feedback.",
+          "usage": "jshell --feedback concise",
+          "example": "jshell --feedback concise"
+        },
+        {
+          "command": "jshell --class-path out",
+          "description": "Launch JShell with a custom classpath.",
+          "usage": "jshell --class-path out",
+          "example": "jshell --class-path out"
+        },
+        {
+          "command": "jcmd -l",
+          "description": "List JVM processes visible to jcmd.",
+          "usage": "jcmd -l",
+          "example": "jcmd -l"
+        },
+        {
+          "command": "jfr summary recording.jfr",
+          "description": "Summarize a Java Flight Recorder file.",
+          "usage": "jfr summary recording.jfr",
+          "example": "jfr summary recording.jfr"
+        },
+        {
+          "command": "jfr print recording.jfr",
+          "description": "Print events from a JFR recording.",
+          "usage": "jfr print recording.jfr",
+          "example": "jfr print recording.jfr"
+        },
+        {
+          "command": "jstack -l PID",
+          "description": "Print detailed thread stack traces for a JVM.",
+          "usage": "jstack -l PID",
+          "example": "jstack -l PID"
+        },
+        {
+          "command": "jstat -class PID 1000",
+          "description": "Monitor class loading statistics every second.",
+          "usage": "jstat -class PID 1000",
+          "example": "jstat -class PID 1000"
+        },
+        {
+          "command": "jstat -compiler PID 1000",
+          "description": "Monitor JIT compiler statistics.",
+          "usage": "jstat -compiler PID 1000",
+          "example": "jstat -compiler PID 1000"
+        },
+        {
+          "command": "jmap -clstats PID",
+          "description": "Show class-loader statistics for a JVM.",
+          "usage": "jmap -clstats PID",
+          "example": "jmap -clstats PID"
+        },
+        {
+          "command": "jconsole",
+          "description": "Launch the Java monitoring console.",
+          "usage": "jconsole",
+          "example": "jconsole"
+        },
+        {
+          "command": "mvn -version",
+          "description": "Print Maven version and Java details.",
+          "usage": "mvn -version",
+          "example": "mvn -version"
+        },
+        {
+          "command": "mvn test",
+          "description": "Run Maven tests.",
+          "usage": "mvn test",
+          "example": "mvn test"
+        },
+        {
+          "command": "mvn package -DskipTests",
+          "description": "Package a Maven project without running tests.",
+          "usage": "mvn package -DskipTests",
+          "example": "mvn package -DskipTests"
+        },
+        {
+          "command": "mvn dependency:tree",
+          "description": "Display Maven dependency tree.",
+          "usage": "mvn dependency:tree",
+          "example": "mvn dependency:tree"
+        },
+        {
+          "command": "mvn help:effective-pom",
+          "description": "Show the effective Maven POM.",
+          "usage": "mvn help:effective-pom",
+          "example": "mvn help:effective-pom"
+        },
+        {
+          "command": "gradle --version",
+          "description": "Print Gradle version and environment.",
+          "usage": "gradle --version",
+          "example": "gradle --version"
+        },
+        {
+          "command": "gradle test",
+          "description": "Run Gradle tests.",
+          "usage": "gradle test",
+          "example": "gradle test"
+        },
+        {
+          "command": "gradle tasks --all",
+          "description": "List all Gradle tasks.",
+          "usage": "gradle tasks --all",
+          "example": "gradle tasks --all"
+        },
+        {
+          "command": "gradle dependencies",
+          "description": "Show Gradle dependency reports.",
+          "usage": "gradle dependencies",
+          "example": "gradle dependencies"
+        }
+      ]
+    },
+    {
+      "id": "csharp",
+      "title": "C# / .NET",
+      "entries": [
+        {
+          "command": "dotnet new console -n AuriApp",
+          "description": "Create a console application.",
+          "usage": "dotnet new console -n NAME",
+          "example": "dotnet new console -n AuriApp"
+        },
+        {
+          "command": "dotnet new classlib -n AuriLib",
+          "description": "Create a class library.",
+          "usage": "dotnet new classlib -n NAME",
+          "example": "dotnet new classlib -n AuriLib"
+        },
+        {
+          "command": "dotnet new sln -n AuriSolution",
+          "description": "Create a solution file.",
+          "usage": "dotnet new sln -n NAME",
+          "example": "dotnet new sln -n AuriSolution"
+        },
+        {
+          "command": "dotnet restore",
+          "description": "Restore project dependencies.",
+          "usage": "dotnet restore",
+          "example": "dotnet restore"
+        },
+        {
+          "command": "dotnet build",
+          "description": "Build a .NET project.",
+          "usage": "dotnet build",
+          "example": "dotnet build"
+        },
+        {
+          "command": "dotnet build -c Release",
+          "description": "Build in Release configuration.",
+          "usage": "dotnet build -c Release",
+          "example": "dotnet build -c Release"
+        },
+        {
+          "command": "dotnet clean",
+          "description": "Remove build outputs.",
+          "usage": "dotnet clean",
+          "example": "dotnet clean"
+        },
+        {
+          "command": "dotnet publish -c Release -o ./out",
+          "description": "Publish a Release build.",
+          "usage": "dotnet publish -c Release -o DIRECTORY",
+          "example": "dotnet publish -c Release -o ./out"
+        },
+        {
+          "command": "dotnet run",
+          "description": "Build and run the current project.",
+          "usage": "dotnet run",
+          "example": "dotnet run"
+        },
+        {
+          "command": "dotnet test",
+          "description": "Run project tests.",
+          "usage": "dotnet test",
+          "example": "dotnet test"
+        },
+        {
+          "command": "dotnet format",
+          "description": "Format a .NET project.",
+          "usage": "dotnet format",
+          "example": "dotnet format"
+        },
+        {
+          "command": "dotnet list package",
+          "description": "List NuGet dependencies.",
+          "usage": "dotnet list package",
+          "example": "dotnet list package"
+        },
+        {
+          "command": "dotnet --info",
+          "description": "Show .NET SDK and runtime information.",
+          "usage": "dotnet --info",
+          "example": "dotnet --info"
+        },
+        {
+          "command": "mcs Program.cs",
+          "description": "Compile C# with Mono's compiler when installed.",
+          "usage": "mcs FILE.cs",
+          "example": "mcs Program.cs"
+        },
+        {
+          "command": "mono Program.exe",
+          "description": "Run a Mono-compiled executable.",
+          "usage": "mono FILE.exe",
+          "example": "mono Program.exe"
+        },
+        {
+          "command": "mono --debug Program.exe",
+          "description": "Run with Mono debug information.",
+          "usage": "mono --debug FILE.exe",
+          "example": "mono --debug Program.exe"
+        },
+        {
+          "command": "dotnet sln add AuriApp/AuriApp.csproj",
+          "description": "Add a project to the current solution.",
+          "usage": "dotnet sln add AuriApp/AuriApp.csproj",
+          "example": "dotnet sln add AuriApp/AuriApp.csproj"
+        },
+        {
+          "command": "dotnet run --project AuriApp",
+          "description": "Run a specific project from a parent directory.",
+          "usage": "dotnet run --project AuriApp",
+          "example": "dotnet run --project AuriApp"
+        },
+        {
+          "command": "dotnet run -- arg1 arg2",
+          "description": "Pass command-line arguments to the application.",
+          "usage": "dotnet run -- arg1 arg2",
+          "example": "dotnet run -- arg1 arg2"
+        },
+        {
+          "command": "dotnet watch run",
+          "description": "Watch source files and rebuild/restart the app after changes.",
+          "usage": "dotnet watch run",
+          "example": "dotnet watch run"
+        },
+        {
+          "command": "dotnet add package Newtonsoft.Json",
+          "description": "Add a NuGet package to the project.",
+          "usage": "dotnet add package Newtonsoft.Json",
+          "example": "dotnet add package Newtonsoft.Json"
+        },
+        {
+          "command": "dotnet remove package Newtonsoft.Json",
+          "description": "Remove a NuGet package from the project.",
+          "usage": "dotnet remove package Newtonsoft.Json",
+          "example": "dotnet remove package Newtonsoft.Json"
+        },
+        {
+          "command": "dotnet test --logger \"console;verbosity=detailed\"",
+          "description": "Run tests with detailed console output.",
+          "usage": "dotnet test --logger \"console;verbosity=detailed\"",
+          "example": "dotnet test --logger \"console;verbosity=detailed\""
+        },
+        {
+          "command": "dotnet trace collect --process-id <pid>",
+          "description": "Collect a performance trace from a running .NET process.",
+          "usage": "dotnet trace collect --process-id <pid>",
+          "example": "dotnet trace collect --process-id <pid>"
+        },
+        {
+          "command": "dotnet dump collect -p <pid>",
+          "description": "Capture a process dump for .NET crash diagnostics.",
+          "usage": "dotnet dump collect -p <pid>",
+          "example": "dotnet dump collect -p <pid>"
+        },
+        {
+          "command": "dotnet --list-sdks",
+          "description": "List installed .NET SDKs.",
+          "usage": "dotnet --list-sdks",
+          "example": "dotnet --list-sdks"
+        },
+        {
+          "command": "dotnet --list-runtimes",
+          "description": "List installed .NET runtimes.",
+          "usage": "dotnet --list-runtimes",
+          "example": "dotnet --list-runtimes"
+        },
+        {
+          "command": "dotnet new list",
+          "description": "List available .NET project templates.",
+          "usage": "dotnet new list",
+          "example": "dotnet new list"
+        },
+        {
+          "command": "dotnet new web -n AuriWeb",
+          "description": "Create an ASP.NET Core web project.",
+          "usage": "dotnet new web -n AuriWeb",
+          "example": "dotnet new web -n AuriWeb"
+        },
+        {
+          "command": "dotnet new webapi -n AuriApi",
+          "description": "Create an ASP.NET Core Web API project.",
+          "usage": "dotnet new webapi -n AuriApi",
+          "example": "dotnet new webapi -n AuriApi"
+        },
+        {
+          "command": "dotnet new worker -n AuriWorker",
+          "description": "Create a .NET worker service.",
+          "usage": "dotnet new worker -n AuriWorker",
+          "example": "dotnet new worker -n AuriWorker"
+        },
+        {
+          "command": "dotnet new xunit -n AuriTests",
+          "description": "Create an xUnit test project.",
+          "usage": "dotnet new xunit -n AuriTests",
+          "example": "dotnet new xunit -n AuriTests"
+        },
+        {
+          "command": "dotnet new mstest -n AuriTests",
+          "description": "Create an MSTest project.",
+          "usage": "dotnet new mstest -n AuriTests",
+          "example": "dotnet new mstest -n AuriTests"
+        },
+        {
+          "command": "dotnet new nunit -n AuriTests",
+          "description": "Create an NUnit test project.",
+          "usage": "dotnet new nunit -n AuriTests",
+          "example": "dotnet new nunit -n AuriTests"
+        },
+        {
+          "command": "dotnet sln list",
+          "description": "List projects in the solution.",
+          "usage": "dotnet sln list",
+          "example": "dotnet sln list"
+        },
+        {
+          "command": "dotnet sln add AuriTests/AuriTests.csproj",
+          "description": "Add a test project to the solution.",
+          "usage": "dotnet sln add AuriTests/AuriTests.csproj",
+          "example": "dotnet sln add AuriTests/AuriTests.csproj"
+        },
+        {
+          "command": "dotnet remove AuriApp/AuriApp.csproj",
+          "description": "Remove a project from the solution.",
+          "usage": "dotnet remove AuriApp/AuriApp.csproj",
+          "example": "dotnet remove AuriApp/AuriApp.csproj"
+        },
+        {
+          "command": "dotnet build --no-restore",
+          "description": "Build without restoring packages.",
+          "usage": "dotnet build --no-restore",
+          "example": "dotnet build --no-restore"
+        },
+        {
+          "command": "dotnet build --no-incremental",
+          "description": "Force a non-incremental build.",
+          "usage": "dotnet build --no-incremental",
+          "example": "dotnet build --no-incremental"
+        },
+        {
+          "command": "dotnet build -warnaserror",
+          "description": "Treat build warnings as errors.",
+          "usage": "dotnet build -warnaserror",
+          "example": "dotnet build -warnaserror"
+        },
+        {
+          "command": "dotnet run --no-build",
+          "description": "Run an already-built project.",
+          "usage": "dotnet run --no-build",
+          "example": "dotnet run --no-build"
+        },
+        {
+          "command": "dotnet run --no-restore",
+          "description": "Run without restoring packages.",
+          "usage": "dotnet run --no-restore",
+          "example": "dotnet run --no-restore"
+        },
+        {
+          "command": "dotnet watch --project AuriApp",
+          "description": "Watch a selected project for changes.",
+          "usage": "dotnet watch --project AuriApp",
+          "example": "dotnet watch --project AuriApp"
+        },
+        {
+          "command": "dotnet publish -c Release --self-contained false",
+          "description": "Publish a framework-dependent Release app.",
+          "usage": "dotnet publish -c Release --self-contained false",
+          "example": "dotnet publish -c Release --self-contained false"
+        },
+        {
+          "command": "dotnet publish -c Release -r linux-arm64",
+          "description": "Publish for Linux ARM64.",
+          "usage": "dotnet publish -c Release -r linux-arm64",
+          "example": "dotnet publish -c Release -r linux-arm64"
+        },
+        {
+          "command": "dotnet publish -c Release -r linux-x64",
+          "description": "Publish for Linux x64.",
+          "usage": "dotnet publish -c Release -r linux-x64",
+          "example": "dotnet publish -c Release -r linux-x64"
+        },
+        {
+          "command": "dotnet test --no-build",
+          "description": "Run tests without building.",
+          "usage": "dotnet test --no-build",
+          "example": "dotnet test --no-build"
+        },
+        {
+          "command": "dotnet test --collect \"XPlat Code Coverage\"",
+          "description": "Run tests and collect cross-platform coverage.",
+          "usage": "dotnet test --collect \"XPlat Code Coverage\"",
+          "example": "dotnet test --collect \"XPlat Code Coverage\""
+        },
+        {
+          "command": "dotnet test --filter Category=Unit",
+          "description": "Run tests matching a category filter.",
+          "usage": "dotnet test --filter Category=Unit",
+          "example": "dotnet test --filter Category=Unit"
+        },
+        {
+          "command": "dotnet format --verify-no-changes",
+          "description": "Check formatting without modifying files.",
+          "usage": "dotnet format --verify-no-changes",
+          "example": "dotnet format --verify-no-changes"
+        },
+        {
+          "command": "dotnet format whitespace",
+          "description": "Format whitespace in a .NET project.",
+          "usage": "dotnet format whitespace",
+          "example": "dotnet format whitespace"
+        },
+        {
+          "command": "dotnet list package --outdated",
+          "description": "List outdated NuGet packages.",
+          "usage": "dotnet list package --outdated",
+          "example": "dotnet list package --outdated"
+        },
+        {
+          "command": "dotnet list package --vulnerable",
+          "description": "List packages with known vulnerabilities when supported.",
+          "usage": "dotnet list package --vulnerable",
+          "example": "dotnet list package --vulnerable"
+        },
+        {
+          "command": "dotnet add package Microsoft.Extensions.Logging",
+          "description": "Add Microsoft logging abstractions.",
+          "usage": "dotnet add package Microsoft.Extensions.Logging",
+          "example": "dotnet add package Microsoft.Extensions.Logging"
+        },
+        {
+          "command": "dotnet nuget list source",
+          "description": "List configured NuGet package sources.",
+          "usage": "dotnet nuget list source",
+          "example": "dotnet nuget list source"
+        },
+        {
+          "command": "dotnet nuget locals all --list",
+          "description": "Show NuGet cache locations.",
+          "usage": "dotnet nuget locals all --list",
+          "example": "dotnet nuget locals all --list"
+        },
+        {
+          "command": "dotnet nuget locals all --clear",
+          "description": "Clear local NuGet caches.",
+          "usage": "dotnet nuget locals all --clear",
+          "example": "dotnet nuget locals all --clear"
+        },
+        {
+          "command": "dotnet tool list --global",
+          "description": "List globally installed .NET tools.",
+          "usage": "dotnet tool list --global",
+          "example": "dotnet tool list --global"
+        },
+        {
+          "command": "dotnet tool restore",
+          "description": "Restore local .NET tools.",
+          "usage": "dotnet tool restore",
+          "example": "dotnet tool restore"
+        },
+        {
+          "command": "dotnet tool install --global dotnet-format",
+          "description": "Install the dotnet-format tool.",
+          "usage": "dotnet tool install --global dotnet-format",
+          "example": "dotnet tool install --global dotnet-format"
+        },
+        {
+          "command": "dotnet clean -c Release",
+          "description": "Clean Release build outputs.",
+          "usage": "dotnet clean -c Release",
+          "example": "dotnet clean -c Release"
+        },
+        {
+          "command": "dotnet msbuild -version",
+          "description": "Print MSBuild version.",
+          "usage": "dotnet msbuild -version",
+          "example": "dotnet msbuild -version"
+        },
+        {
+          "command": "dotnet msbuild -t:Rebuild",
+          "description": "Run the MSBuild Rebuild target.",
+          "usage": "dotnet msbuild -t:Rebuild",
+          "example": "dotnet msbuild -t:Rebuild"
+        },
+        {
+          "command": "csc -version",
+          "description": "Print C# compiler version when csc is available.",
+          "usage": "csc -version",
+          "example": "csc -version"
+        },
+        {
+          "command": "csc Program.cs",
+          "description": "Compile a C# source file with csc when available.",
+          "usage": "csc Program.cs",
+          "example": "csc Program.cs"
+        },
+        {
+          "command": "mono --version",
+          "description": "Print Mono runtime version.",
+          "usage": "mono --version",
+          "example": "mono --version"
+        },
+        {
+          "command": "mcs --version",
+          "description": "Print Mono C# compiler version.",
+          "usage": "mcs --version",
+          "example": "mcs --version"
+        },
+        {
+          "command": "mcs -debug Program.cs",
+          "description": "Compile with Mono debug symbols.",
+          "usage": "mcs -debug Program.cs",
+          "example": "mcs -debug Program.cs"
+        },
+        {
+          "command": "mono --debug --trace=program Program.exe",
+          "description": "Run a Mono program with tracing.",
+          "usage": "mono --debug --trace=program Program.exe",
+          "example": "mono --debug --trace=program Program.exe"
+        },
+        {
+          "command": "nuget locals all -list",
+          "description": "List NuGet local cache locations.",
+          "usage": "nuget locals all -list",
+          "example": "nuget locals all -list"
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "title": "Termux & Shell",
+      "entries": [
+        {
+          "command": "pwd",
+          "description": "Print the current directory.",
+          "usage": "pwd",
+          "example": "pwd"
+        },
+        {
+          "command": "ls -lah",
+          "description": "List files, including hidden files, with readable sizes.",
+          "usage": "ls -lah [PATH]",
+          "example": "ls -lah"
+        },
+        {
+          "command": "cd DIRECTORY",
+          "description": "Change the current directory.",
+          "usage": "cd PATH",
+          "example": "cd ~/AuriTerm"
+        },
+        {
+          "command": "mkdir -p DIRECTORY",
+          "description": "Create a directory and missing parents.",
+          "usage": "mkdir -p PATH",
+          "example": "mkdir -p src/modules"
+        },
+        {
+          "command": "cp -r SOURCE DEST",
+          "description": "Copy files or directories recursively.",
+          "usage": "cp -r SOURCE DEST",
+          "example": "cp -r src src-backup"
+        },
+        {
+          "command": "mv SOURCE DEST",
+          "description": "Move or rename a file or directory.",
+          "usage": "mv SOURCE DEST",
+          "example": "mv old.cpp new.cpp"
+        },
+        {
+          "command": "rm -i FILE",
+          "description": "Ask before removing a file.",
+          "usage": "rm -i FILE",
+          "example": "rm -i old.txt"
+        },
+        {
+          "command": "find . -type f",
+          "description": "List regular files below the current directory.",
+          "usage": "find PATH -type f",
+          "example": "find . -type f"
+        },
+        {
+          "command": "grep -Rni PATTERN .",
+          "description": "Search text recursively, showing line numbers.",
+          "usage": "grep -Rni PATTERN PATH",
+          "example": "grep -Rni TODO src"
+        },
+        {
+          "command": "du -sh .",
+          "description": "Show the total size of the current directory.",
+          "usage": "du -sh PATH",
+          "example": "du -sh ."
+        },
+        {
+          "command": "df -h",
+          "description": "Show filesystem space in human-readable units.",
+          "usage": "df -h",
+          "example": "df -h"
+        },
+        {
+          "command": "uname -a",
+          "description": "Print kernel and machine information.",
+          "usage": "uname -a",
+          "example": "uname -a"
+        },
+        {
+          "command": "which clang++",
+          "description": "Locate a command in PATH.",
+          "usage": "which COMMAND",
+          "example": "which clang++"
+        },
+        {
+          "command": "tar -czf backup.tar.gz DIRECTORY",
+          "description": "Create a gzip-compressed tar archive.",
+          "usage": "tar -czf ARCHIVE.tar.gz DIRECTORY",
+          "example": "tar -czf backup.tar.gz project"
+        },
+        {
+          "command": "unzip archive.zip",
+          "description": "Extract a ZIP archive.",
+          "usage": "unzip ARCHIVE.zip",
+          "example": "unzip command-engine.zip"
+        },
+        {
+          "command": "zip -r archive.zip DIRECTORY",
+          "description": "Create a ZIP archive from a directory.",
+          "usage": "zip -r ARCHIVE.zip DIRECTORY",
+          "example": "zip -r source.zip AuriTerm-CommandEngine"
+        },
+        {
+          "command": "pkg update",
+          "description": "Refresh Termux package indexes.",
+          "usage": "pkg update",
+          "example": "pkg update"
+        },
+        {
+          "command": "pkg update && pkg upgrade -y",
+          "description": "Refresh package indexes and upgrade installed Termux packages.",
+          "usage": "pkg update && pkg upgrade -y",
+          "example": "pkg update && pkg upgrade -y"
+        },
+        {
+          "command": "pkg install clang python openjdk-17 mono dotnet-sdk gdb valgrind -y",
+          "description": "Attempt to install the language toolchains and debugging tools listed in the reference; availability varies by Termux repository.",
+          "usage": "pkg install PACKAGE... -y",
+          "example": "pkg install clang python openjdk-17 mono dotnet-sdk gdb valgrind -y"
+        },
+        {
+          "command": "pkg install clang cmake make",
+          "description": "Install common C/C++ build tools in Termux.",
+          "usage": "pkg install PACKAGES",
+          "example": "pkg install clang cmake make"
+        },
+        {
+          "command": "pkg search cmake",
+          "description": "Search Termux package indexes for CMake.",
+          "usage": "pkg search cmake",
+          "example": "pkg search cmake"
+        },
+        {
+          "command": "pkg show clang",
+          "description": "Show Termux package metadata for Clang.",
+          "usage": "pkg show clang",
+          "example": "pkg show clang"
+        },
+        {
+          "command": "pkg list-installed",
+          "description": "List installed Termux packages.",
+          "usage": "pkg list-installed",
+          "example": "pkg list-installed"
+        },
+        {
+          "command": "pkg upgrade -y",
+          "description": "Upgrade installed Termux packages.",
+          "usage": "pkg upgrade -y",
+          "example": "pkg upgrade -y"
+        },
+        {
+          "command": "termux-setup-storage",
+          "description": "Request access to shared Android storage.",
+          "usage": "termux-setup-storage",
+          "example": "termux-setup-storage"
+        },
+        {
+          "command": "termux-info",
+          "description": "Show Termux environment information.",
+          "usage": "termux-info",
+          "example": "termux-info"
+        },
+        {
+          "command": "command -v python clang++ git",
+          "description": "Check whether key commands are on PATH.",
+          "usage": "command -v python clang++ git",
+          "example": "command -v python clang++ git"
+        },
+        {
+          "command": "env | sort",
+          "description": "Print environment variables in sorted order.",
+          "usage": "env | sort",
+          "example": "env | sort"
+        },
+        {
+          "command": "printenv HOME",
+          "description": "Print the HOME environment variable.",
+          "usage": "printenv HOME",
+          "example": "printenv HOME"
+        },
+        {
+          "command": "whoami",
+          "description": "Print the current user name.",
+          "usage": "whoami",
+          "example": "whoami"
+        },
+        {
+          "command": "id",
+          "description": "Show user and group identifiers.",
+          "usage": "id",
+          "example": "id"
+        },
+        {
+          "command": "ps -ef",
+          "description": "List running processes.",
+          "usage": "ps -ef",
+          "example": "ps -ef"
+        },
+        {
+          "command": "top",
+          "description": "Open an interactive process monitor.",
+          "usage": "top",
+          "example": "top"
+        },
+        {
+          "command": "free -h",
+          "description": "Show memory usage where supported.",
+          "usage": "free -h",
+          "example": "free -h"
+        },
+        {
+          "command": "uptime",
+          "description": "Show system uptime and load averages.",
+          "usage": "uptime",
+          "example": "uptime"
+        },
+        {
+          "command": "date -Iseconds",
+          "description": "Print date and time in ISO format.",
+          "usage": "date -Iseconds",
+          "example": "date -Iseconds"
+        },
+        {
+          "command": "stat main.py",
+          "description": "Show file metadata.",
+          "usage": "stat main.py",
+          "example": "stat main.py"
+        },
+        {
+          "command": "file main.py",
+          "description": "Identify a file type.",
+          "usage": "file main.py",
+          "example": "file main.py"
+        },
+        {
+          "command": "sha256sum archive.zip",
+          "description": "Calculate a SHA-256 checksum.",
+          "usage": "sha256sum archive.zip",
+          "example": "sha256sum archive.zip"
+        },
+        {
+          "command": "md5sum archive.zip",
+          "description": "Calculate an MD5 checksum for quick integrity comparison.",
+          "usage": "md5sum archive.zip",
+          "example": "md5sum archive.zip"
+        },
+        {
+          "command": "tar -tf archive.tar",
+          "description": "List files in a tar archive.",
+          "usage": "tar -tf archive.tar",
+          "example": "tar -tf archive.tar"
+        },
+        {
+          "command": "tar -xf archive.tar -C extracted/",
+          "description": "Extract a tar archive into a directory.",
+          "usage": "tar -xf archive.tar -C extracted/",
+          "example": "tar -xf archive.tar -C extracted/"
+        },
+        {
+          "command": "gzip -k source.log",
+          "description": "Compress a file while keeping the original.",
+          "usage": "gzip -k source.log",
+          "example": "gzip -k source.log"
+        },
+        {
+          "command": "gzip -dk source.log.gz",
+          "description": "Decompress a gzip file while keeping the archive.",
+          "usage": "gzip -dk source.log.gz",
+          "example": "gzip -dk source.log.gz"
+        },
+        {
+          "command": "curl -I https://example.com",
+          "description": "Fetch HTTP response headers.",
+          "usage": "curl -I https://example.com",
+          "example": "curl -I https://example.com"
+        },
+        {
+          "command": "curl -L https://example.com -o page.html",
+          "description": "Download a web page following redirects.",
+          "usage": "curl -L https://example.com -o page.html",
+          "example": "curl -L https://example.com -o page.html"
+        },
+        {
+          "command": "wget --spider https://example.com",
+          "description": "Check whether a URL is reachable with wget.",
+          "usage": "wget --spider https://example.com",
+          "example": "wget --spider https://example.com"
+        },
+        {
+          "command": "ping -c 4 example.com",
+          "description": "Send four network echo requests.",
+          "usage": "ping -c 4 example.com",
+          "example": "ping -c 4 example.com"
+        },
+        {
+          "command": "getprop ro.build.version.release",
+          "description": "Read Android release property.",
+          "usage": "getprop ro.build.version.release",
+          "example": "getprop ro.build.version.release"
+        },
+        {
+          "command": "git remote -v",
+          "description": "Show configured Git remotes.",
+          "usage": "git remote -v",
+          "example": "git remote -v"
+        },
+        {
+          "command": "git fetch --all --prune",
+          "description": "Fetch remotes and prune deleted remote branches.",
+          "usage": "git fetch --all --prune",
+          "example": "git fetch --all --prune"
+        },
+        {
+          "command": "git stash push -m \"work in progress\"",
+          "description": "Temporarily save uncommitted changes.",
+          "usage": "git stash push -m \"work in progress\"",
+          "example": "git stash push -m \"work in progress\""
+        },
+        {
+          "command": "git stash list",
+          "description": "List saved Git stashes.",
+          "usage": "git stash list",
+          "example": "git stash list"
+        },
+        {
+          "command": "git stash pop",
+          "description": "Reapply the latest stash.",
+          "usage": "git stash pop",
+          "example": "git stash pop"
+        },
+        {
+          "command": "git tag --list",
+          "description": "List repository tags.",
+          "usage": "git tag --list",
+          "example": "git tag --list"
+        },
+        {
+          "command": "git show --stat --oneline HEAD",
+          "description": "Summarize the latest commit.",
+          "usage": "git show --stat --oneline HEAD",
+          "example": "git show --stat --oneline HEAD"
+        },
+        {
+          "command": "git restore --staged FILE",
+          "description": "Unstage a file without discarding its changes.",
+          "usage": "git restore --staged FILE",
+          "example": "git restore --staged FILE"
+        },
+        {
+          "command": "git switch main",
+          "description": "Switch to the main branch.",
+          "usage": "git switch main",
+          "example": "git switch main"
+        },
+        {
+          "command": "git pull --rebase",
+          "description": "Update the current branch using rebase.",
+          "usage": "git pull --rebase",
+          "example": "git pull --rebase"
+        },
+        {
+          "command": "git log --graph --oneline --all",
+          "description": "Show a compact graph of repository history.",
+          "usage": "git log --graph --oneline --all",
+          "example": "git log --graph --oneline --all"
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "title": "Git & GitHub",
+      "entries": [
+        {
+          "command": "git status",
+          "description": "Show working-tree and staging status.",
+          "usage": "git status",
+          "example": "git status"
+        },
+        {
+          "command": "git add .",
+          "description": "Stage changes in the current repository.",
+          "usage": "git add PATH",
+          "example": "git add ."
+        },
+        {
+          "command": "git add -A",
+          "description": "Stage additions, modifications, and deletions.",
+          "usage": "git add -A",
+          "example": "git add -A"
+        },
+        {
+          "command": "git commit -m \"message\"",
+          "description": "Create a commit from staged changes.",
+          "usage": "git commit -m MESSAGE",
+          "example": "git commit -m \"Add command engine\""
+        },
+        {
+          "command": "git push",
+          "description": "Push the current branch to its upstream.",
+          "usage": "git push",
+          "example": "git push"
+        },
+        {
+          "command": "git pull --ff-only",
+          "description": "Fetch and fast-forward the current branch when possible.",
+          "usage": "git pull --ff-only",
+          "example": "git pull --ff-only"
+        },
+        {
+          "command": "git log --oneline --decorate -10",
+          "description": "Show recent commits in compact form.",
+          "usage": "git log --oneline -N",
+          "example": "git log --oneline --decorate -10"
+        },
+        {
+          "command": "git diff",
+          "description": "Show unstaged changes.",
+          "usage": "git diff",
+          "example": "git diff"
+        },
+        {
+          "command": "git diff --staged",
+          "description": "Show staged changes.",
+          "usage": "git diff --staged",
+          "example": "git diff --staged"
+        },
+        {
+          "command": "git branch --show-current",
+          "description": "Print the current branch name.",
+          "usage": "git branch --show-current",
+          "example": "git branch --show-current"
+        },
+        {
+          "command": "git switch -c feature/name",
+          "description": "Create and switch to a branch.",
+          "usage": "git switch -c BRANCH",
+          "example": "git switch -c feature/command-engine"
+        },
+        {
+          "command": "git clone URL",
+          "description": "Clone a repository.",
+          "usage": "git clone URL",
+          "example": "git clone https://github.com/GlimpyGD/AuriTerm.git"
+        },
+        {
+          "command": "git branch -vv",
+          "description": "Show local branches and upstream tracking.",
+          "usage": "git branch -vv",
+          "example": "git branch -vv"
+        },
+        {
+          "command": "git remote show origin",
+          "description": "Show details for the origin remote.",
+          "usage": "git remote show origin",
+          "example": "git remote show origin"
+        },
+        {
+          "command": "git log -p -1",
+          "description": "Show the latest commit with its patch.",
+          "usage": "git log -p -1",
+          "example": "git log -p -1"
+        },
+        {
+          "command": "git diff --name-only",
+          "description": "List files changed in the working tree.",
+          "usage": "git diff --name-only",
+          "example": "git diff --name-only"
+        },
+        {
+          "command": "git diff --stat",
+          "description": "Summarize working-tree changes.",
+          "usage": "git diff --stat",
+          "example": "git diff --stat"
+        },
+        {
+          "command": "git blame README.md",
+          "description": "Show line-by-line authorship for README.",
+          "usage": "git blame README.md",
+          "example": "git blame README.md"
+        },
+        {
+          "command": "git show-ref --heads",
+          "description": "List local branch references.",
+          "usage": "git show-ref --heads",
+          "example": "git show-ref --heads"
+        },
+        {
+          "command": "git merge --no-ff feature/example",
+          "description": "Merge a feature branch with a merge commit.",
+          "usage": "git merge --no-ff feature/example",
+          "example": "git merge --no-ff feature/example"
+        },
+        {
+          "command": "git rebase --abort",
+          "description": "Abort an in-progress rebase.",
+          "usage": "git rebase --abort",
+          "example": "git rebase --abort"
+        },
+        {
+          "command": "git cherry-pick COMMIT",
+          "description": "Apply a selected commit to the current branch.",
+          "usage": "git cherry-pick COMMIT",
+          "example": "git cherry-pick COMMIT"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "title": "Build Tools",
+      "entries": [
+        {
+          "command": "cmake --version",
+          "description": "Check the installed CMake version.",
+          "usage": "cmake --version",
+          "example": "cmake --version"
+        },
+        {
+          "command": "make --version",
+          "description": "Check GNU Make availability.",
+          "usage": "make --version",
+          "example": "make --version"
+        },
+        {
+          "command": "clang++ --version",
+          "description": "Check Clang++ availability.",
+          "usage": "clang++ --version",
+          "example": "clang++ --version"
+        },
+        {
+          "command": "g++ --version",
+          "description": "Check GNU C++ compiler availability.",
+          "usage": "g++ --version",
+          "example": "g++ --version"
+        },
+        {
+          "command": "ninja --version",
+          "description": "Check Ninja build tool availability.",
+          "usage": "ninja --version",
+          "example": "ninja --version"
+        },
+        {
+          "command": "cmake -S . -B build",
+          "description": "Configure a CMake project.",
+          "usage": "cmake -S SOURCE -B BUILD",
+          "example": "cmake -S . -B build"
+        },
+        {
+          "command": "cmake --build build --parallel 2",
+          "description": "Build a CMake project with two jobs.",
+          "usage": "cmake --build BUILD --parallel N",
+          "example": "cmake --build build --parallel 2"
+        },
+        {
+          "command": "make clean",
+          "description": "Run the Makefile clean target.",
+          "usage": "make clean",
+          "example": "make clean"
+        },
+        {
+          "command": "cmake --install build",
+          "description": "Install files from a configured CMake build.",
+          "usage": "cmake --install build",
+          "example": "cmake --install build"
+        },
+        {
+          "command": "cmake --find-package -DNAME=Threads -DCOMPILER_ID=Clang -DLANGUAGE=CXX -DMODE=EXIST",
+          "description": "Check whether CMake can locate the Threads package.",
+          "usage": "cmake --find-package -DNAME=Threads -DCOMPILER_ID=Clang -DLANGUAGE=CXX -DMODE=EXIST",
+          "example": "cmake --find-package -DNAME=Threads -DCOMPILER_ID=Clang -DLANGUAGE=CXX -DMODE=EXIST"
+        },
+        {
+          "command": "ninja -C build -v",
+          "description": "Build with verbose Ninja output.",
+          "usage": "ninja -C build -v",
+          "example": "ninja -C build -v"
+        },
+        {
+          "command": "make -n",
+          "description": "Preview Make commands without executing them.",
+          "usage": "make -n",
+          "example": "make -n"
+        },
+        {
+          "command": "make -B",
+          "description": "Force Make to rebuild targets.",
+          "usage": "make -B",
+          "example": "make -B"
+        },
+        {
+          "command": "pkg-config --modversion zlib",
+          "description": "Print the installed zlib version.",
+          "usage": "pkg-config --modversion zlib",
+          "example": "pkg-config --modversion zlib"
+        },
+        {
+          "command": "pkg-config --cflags --libs openssl",
+          "description": "Print OpenSSL compiler and linker flags.",
+          "usage": "pkg-config --cflags --libs openssl",
+          "example": "pkg-config --cflags --libs openssl"
+        },
+        {
+          "command": "clang++ -### main.cpp",
+          "description": "Print the compiler pipeline without running it.",
+          "usage": "clang++ -### main.cpp",
+          "example": "clang++ -### main.cpp"
+        },
+        {
+          "command": "clang++ -ftime-trace main.cpp -o main",
+          "description": "Generate compiler time-trace data where supported.",
+          "usage": "clang++ -ftime-trace main.cpp -o main",
+          "example": "clang++ -ftime-trace main.cpp -o main"
+        },
+        {
+          "command": "cmake --fresh -S . -B build",
+          "description": "Reconfigure a CMake build directory from scratch.",
+          "usage": "cmake --fresh -S . -B build",
+          "example": "cmake --fresh -S . -B build"
+        }
+      ]
+    },
+    {
+      "id": "debug",
+      "title": "Debugging",
+      "entries": [
+        {
+          "command": "python -m trace --trace main.py",
+          "description": "Trace Python line execution.",
+          "usage": "python -m trace --trace FILE.py",
+          "example": "python -m trace --trace main.py"
+        },
+        {
+          "command": "jstack PID",
+          "description": "Print JVM thread stack traces for a process.",
+          "usage": "jstack PID",
+          "example": "jstack 1234"
+        },
+        {
+          "command": "jstat -gc PID 1000",
+          "description": "Sample JVM garbage collection stats every second.",
+          "usage": "jstat -gc PID MILLIS",
+          "example": "jstat -gc 1234 1000"
+        },
+        {
+          "command": "jmap -histo PID",
+          "description": "Display a JVM heap histogram.",
+          "usage": "jmap -histo PID",
+          "example": "jmap -histo 1234"
+        }
+      ]
+    },
+    {
+      "id": "hosting",
+      "title": "Web Hosting & Deployment",
+      "entries": [
+        {
+          "command": "php -S 127.0.0.1:8000 -t public",
+          "description": "Start PHP built-in server on loopback.",
+          "usage": "php -S 127.0.0.1:8000 -t public",
+          "example": "php -S 127.0.0.1:8000 -t public"
+        },
+        {
+          "command": "npx serve public -l 8000",
+          "description": "Serve a static directory using the serve package.",
+          "usage": "npx serve public -l 8000",
+          "example": "npx serve public -l 8000"
+        },
+        {
+          "command": "npx http-server public -p 8000",
+          "description": "Serve a directory using http-server.",
+          "usage": "npx http-server public -p 8000",
+          "example": "npx http-server public -p 8000"
+        },
+        {
+          "command": "busybox httpd -f -p 8080 -h public",
+          "description": "Start BusyBox HTTP server in foreground.",
+          "usage": "busybox httpd -f -p 8080 -h public",
+          "example": "busybox httpd -f -p 8080 -h public"
+        },
+        {
+          "command": "cloudflared tunnel --url http://localhost:8000",
+          "description": "Create a temporary Cloudflare Tunnel to a local web server.",
+          "usage": "cloudflared tunnel --url http://localhost:8000",
+          "example": "cloudflared tunnel --url http://localhost:8000"
+        },
+        {
+          "command": "ngrok http 8000",
+          "description": "Expose a local HTTP server through an ngrok tunnel.",
+          "usage": "ngrok http 8000",
+          "example": "ngrok http 8000"
+        },
+        {
+          "command": "vercel --version",
+          "description": "Check Vercel CLI availability.",
+          "usage": "vercel --version",
+          "example": "vercel --version"
+        },
+        {
+          "command": "vercel login",
+          "description": "Authenticate the Vercel CLI.",
+          "usage": "vercel login",
+          "example": "vercel login"
+        },
+        {
+          "command": "vercel",
+          "description": "Deploy the current project to Vercel.",
+          "usage": "vercel",
+          "example": "vercel"
+        },
+        {
+          "command": "vercel --prod",
+          "description": "Deploy the current project to Vercel production.",
+          "usage": "vercel --prod",
+          "example": "vercel --prod"
+        },
+        {
+          "command": "netlify --version",
+          "description": "Check Netlify CLI availability.",
+          "usage": "netlify --version",
+          "example": "netlify --version"
+        },
+        {
+          "command": "netlify login",
+          "description": "Authenticate the Netlify CLI.",
+          "usage": "netlify login",
+          "example": "netlify login"
+        },
+        {
+          "command": "netlify init",
+          "description": "Initialize Netlify site configuration.",
+          "usage": "netlify init",
+          "example": "netlify init"
+        },
+        {
+          "command": "netlify deploy",
+          "description": "Create a Netlify draft deployment.",
+          "usage": "netlify deploy",
+          "example": "netlify deploy"
+        },
+        {
+          "command": "netlify deploy --prod --dir=public",
+          "description": "Deploy the public directory to Netlify production.",
+          "usage": "netlify deploy --prod --dir=public",
+          "example": "netlify deploy --prod --dir=public"
+        },
+        {
+          "command": "wrangler --version",
+          "description": "Check Cloudflare Wrangler CLI availability.",
+          "usage": "wrangler --version",
+          "example": "wrangler --version"
+        },
+        {
+          "command": "wrangler login",
+          "description": "Authenticate Wrangler with Cloudflare.",
+          "usage": "wrangler login",
+          "example": "wrangler login"
+        },
+        {
+          "command": "wrangler pages project list",
+          "description": "List Cloudflare Pages projects.",
+          "usage": "wrangler pages project list",
+          "example": "wrangler pages project list"
+        },
+        {
+          "command": "wrangler pages deploy public",
+          "description": "Deploy a static directory to Cloudflare Pages.",
+          "usage": "wrangler pages deploy public",
+          "example": "wrangler pages deploy public"
+        },
+        {
+          "command": "firebase --version",
+          "description": "Check Firebase CLI availability.",
+          "usage": "firebase --version",
+          "example": "firebase --version"
+        },
+        {
+          "command": "firebase login",
+          "description": "Authenticate Firebase CLI.",
+          "usage": "firebase login",
+          "example": "firebase login"
+        },
+        {
+          "command": "firebase init hosting",
+          "description": "Configure Firebase Hosting for the current project.",
+          "usage": "firebase init hosting",
+          "example": "firebase init hosting"
+        },
+        {
+          "command": "firebase deploy --only hosting",
+          "description": "Deploy the configured Firebase Hosting site.",
+          "usage": "firebase deploy --only hosting",
+          "example": "firebase deploy --only hosting"
+        },
+        {
+          "command": "surge --version",
+          "description": "Check Surge CLI availability.",
+          "usage": "surge --version",
+          "example": "surge --version"
+        },
+        {
+          "command": "surge public",
+          "description": "Publish a static directory using Surge.",
+          "usage": "surge public",
+          "example": "surge public"
+        },
+        {
+          "command": "git push origin main",
+          "description": "Push the main branch to the configured GitHub remote.",
+          "usage": "git push origin main",
+          "example": "git push origin main"
+        },
+        {
+          "command": "git subtree push --prefix public origin gh-pages",
+          "description": "Publish a public folder to a gh-pages branch using Git subtree.",
+          "usage": "git subtree push --prefix public origin gh-pages",
+          "example": "git subtree push --prefix public origin gh-pages"
+        },
+        {
+          "command": "npx gh-pages -d public",
+          "description": "Publish a static directory to GitHub Pages using gh-pages package.",
+          "usage": "npx gh-pages -d public",
+          "example": "npx gh-pages -d public"
+        },
+        {
+          "command": "npm run build",
+          "description": "Build a web project using its package script.",
+          "usage": "npm run build",
+          "example": "npm run build"
+        },
+        {
+          "command": "npm run preview -- --host 127.0.0.1",
+          "description": "Preview a built web project locally.",
+          "usage": "npm run preview -- --host 127.0.0.1",
+          "example": "npm run preview -- --host 127.0.0.1"
+        },
+        {
+          "command": "npm run dev -- --host 0.0.0.0",
+          "description": "Start a development server on all interfaces.",
+          "usage": "npm run dev -- --host 0.0.0.0",
+          "example": "npm run dev -- --host 0.0.0.0"
+        },
+        {
+          "command": "python -m http.server 8080 --bind 0.0.0.0",
+          "description": "Serve a folder on all network interfaces; use only on trusted networks.",
+          "usage": "python -m http.server 8080 --bind 0.0.0.0",
+          "example": "python -m http.server 8080 --bind 0.0.0.0"
+        },
+        {
+          "command": "curl -I http://127.0.0.1:8000",
+          "description": "Check local web server response headers.",
+          "usage": "curl -I http://127.0.0.1:8000",
+          "example": "curl -I http://127.0.0.1:8000"
+        },
+        {
+          "command": "curl -sS http://127.0.0.1:8000/",
+          "description": "Request the local site root.",
+          "usage": "curl -sS http://127.0.0.1:8000/",
+          "example": "curl -sS http://127.0.0.1:8000/"
+        },
+        {
+          "command": "npx vercel --yes",
+          "description": "Deploy using Vercel CLI with default prompts accepted.",
+          "usage": "npx vercel --yes",
+          "example": "npx vercel --yes"
+        },
+        {
+          "command": "netlify status",
+          "description": "Show Netlify CLI authentication and site status.",
+          "usage": "netlify status",
+          "example": "netlify status"
+        },
+        {
+          "command": "wrangler pages deployment list",
+          "description": "List recent Cloudflare Pages deployments.",
+          "usage": "wrangler pages deployment list",
+          "example": "wrangler pages deployment list"
+        },
+        {
+          "command": "firebase hosting:sites:list",
+          "description": "List Firebase Hosting sites in the active project.",
+          "usage": "firebase hosting:sites:list",
+          "example": "firebase hosting:sites:list"
+        },
+        {
+          "command": "firebase hosting:channel:list",
+          "description": "List Firebase Hosting preview channels.",
+          "usage": "firebase hosting:channel:list",
+          "example": "firebase hosting:channel:list"
+        },
+        {
+          "command": "python -m http.server 3000 --directory dist",
+          "description": "Host a production build folder locally.",
+          "usage": "python -m http.server 3000 --directory dist",
+          "example": "python -m http.server 3000 --directory dist"
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "title": "QR Codes",
+      "entries": [
+        {
+          "command": "qrencode -o site-qr.png \"https://example.com\"",
+          "description": "Create a PNG QR code for a website URL.",
+          "usage": "qrencode -o site-qr.png \"https://example.com\"",
+          "example": "qrencode -o site-qr.png \"https://example.com\""
+        },
+        {
+          "command": "qrencode -t ANSIUTF8 \"https://example.com\"",
+          "description": "Display a QR code directly in a compatible terminal.",
+          "usage": "qrencode -t ANSIUTF8 \"https://example.com\"",
+          "example": "qrencode -t ANSIUTF8 \"https://example.com\""
+        },
+        {
+          "command": "qrencode -t SVG -o site-qr.svg \"https://example.com\"",
+          "description": "Create an SVG QR code.",
+          "usage": "qrencode -t SVG -o site-qr.svg \"https://example.com\"",
+          "example": "qrencode -t SVG -o site-qr.svg \"https://example.com\""
+        },
+        {
+          "command": "qrencode -s 10 -o large-qr.png \"https://example.com\"",
+          "description": "Create a larger PNG QR code.",
+          "usage": "qrencode -s 10 -o large-qr.png \"https://example.com\"",
+          "example": "qrencode -s 10 -o large-qr.png \"https://example.com\""
+        },
+        {
+          "command": "qrencode -l H -o robust-qr.png \"https://example.com\"",
+          "description": "Create a QR code with high error correction.",
+          "usage": "qrencode -l H -o robust-qr.png \"https://example.com\"",
+          "example": "qrencode -l H -o robust-qr.png \"https://example.com\""
+        },
+        {
+          "command": "qrencode -o email-qr.png \"mailto:hello@example.com\"",
+          "description": "Create a QR code containing an email link.",
+          "usage": "qrencode -o email-qr.png \"mailto:hello@example.com\"",
+          "example": "qrencode -o email-qr.png \"mailto:hello@example.com\""
+        },
+        {
+          "command": "qrencode -o phone-qr.png \"tel:+10000000000\"",
+          "description": "Create a QR code containing a telephone link.",
+          "usage": "qrencode -o phone-qr.png \"tel:+10000000000\"",
+          "example": "qrencode -o phone-qr.png \"tel:+10000000000\""
+        },
+        {
+          "command": "qrencode -o text-qr.png \"Hello from AuriTerm\"",
+          "description": "Create a QR code containing plain text.",
+          "usage": "qrencode -o text-qr.png \"Hello from AuriTerm\"",
+          "example": "qrencode -o text-qr.png \"Hello from AuriTerm\""
+        },
+        {
+          "command": "qrencode -o github-qr.png \"https://github.com/USER/REPO\"",
+          "description": "Create a QR code for a GitHub repository.",
+          "usage": "qrencode -o github-qr.png \"https://github.com/USER/REPO\"",
+          "example": "qrencode -o github-qr.png \"https://github.com/USER/REPO\""
+        },
+        {
+          "command": "qrencode -o wifi-qr.png \"WIFI:T:WPA;S:NETWORK_NAME;P:PASSWORD;;\"",
+          "description": "Create a Wi-Fi QR code template; replace placeholders locally and do not share private credentials.",
+          "usage": "qrencode -o wifi-qr.png \"WIFI:T:WPA;S:NETWORK_NAME;P:PASSWORD;;\"",
+          "example": "qrencode -o wifi-qr.png \"WIFI:T:WPA;S:NETWORK_NAME;P:PASSWORD;;\""
+        },
+        {
+          "command": "python -m pip install qrcode[pil]",
+          "description": "Install Python QR-code generation package.",
+          "usage": "python -m pip install qrcode[pil]",
+          "example": "python -m pip install qrcode[pil]"
+        },
+        {
+          "command": "python -c \"import qrcode; qrcode.make(\"https://example.com\").save(\"site-qr.png\")\"",
+          "description": "Generate a URL QR code using the Python qrcode package.",
+          "usage": "python -c \"import qrcode; qrcode.make(\"https://example.com\").save(\"site-qr.png\")\"",
+          "example": "python -c \"import qrcode; qrcode.make(\"https://example.com\").save(\"site-qr.png\")\""
+        },
+        {
+          "command": "zbarimg site-qr.png",
+          "description": "Read a QR code image using zbarimg when installed.",
+          "usage": "zbarimg site-qr.png",
+          "example": "zbarimg site-qr.png"
+        },
+        {
+          "command": "qrencode --help",
+          "description": "Show qrencode options and output formats.",
+          "usage": "qrencode --help",
+          "example": "qrencode --help"
+        },
+        {
+          "command": "qrencode -t UTF8 \"AuriTerm\"",
+          "description": "Render a text QR code using UTF-8 terminal blocks.",
+          "usage": "qrencode -t UTF8 \"AuriTerm\"",
+          "example": "qrencode -t UTF8 \"AuriTerm\""
+        },
+        {
+          "command": "qrencode -o contact-qr.png \"MECARD:N:AuriTerm;URL:https://example.com;;\"",
+          "description": "Create a contact-style QR code.",
+          "usage": "qrencode -o contact-qr.png \"MECARD:N:AuriTerm;URL:https://example.com;;\"",
+          "example": "qrencode -o contact-qr.png \"MECARD:N:AuriTerm;URL:https://example.com;;\""
+        },
+        {
+          "command": "qrencode -o map-qr.png \"geo:47.681;16.584\"",
+          "description": "Create a QR code with a generic map coordinate URI example.",
+          "usage": "qrencode -o map-qr.png \"geo:47.681;16.584\"",
+          "example": "qrencode -o map-qr.png \"geo:47.681;16.584\""
+        },
+        {
+          "command": "qrencode -o calendar-qr.png \"https://example.com/event\"",
+          "description": "Create a QR code linking to an event page.",
+          "usage": "qrencode -o calendar-qr.png \"https://example.com/event\"",
+          "example": "qrencode -o calendar-qr.png \"https://example.com/event\""
+        },
+        {
+          "command": "qrencode -o docs-qr.png \"https://example.com/docs\"",
+          "description": "Create a QR code linking to documentation.",
+          "usage": "qrencode -o docs-qr.png \"https://example.com/docs\"",
+          "example": "qrencode -o docs-qr.png \"https://example.com/docs\""
+        },
+        {
+          "command": "qrencode -o download-qr.png \"https://example.com/download\"",
+          "description": "Create a QR code linking to a download page.",
+          "usage": "qrencode -o download-qr.png \"https://example.com/download\"",
+          "example": "qrencode -o download-qr.png \"https://example.com/download\""
+        },
+        {
+          "command": "python -c \"from PIL import Image; Image.open(\"site-qr.png\").verify()\"",
+          "description": "Verify that a generated QR PNG can be opened as an image.",
+          "usage": "python -c \"from PIL import Image; Image.open(\"site-qr.png\").verify()\"",
+          "example": "python -c \"from PIL import Image; Image.open(\"site-qr.png\").verify()\""
+        },
+        {
+          "command": "python -c \"import qrcode; print(qrcode.__file__)\"",
+          "description": "Check where the Python qrcode module is installed.",
+          "usage": "python -c \"import qrcode; print(qrcode.__file__)\"",
+          "example": "python -c \"import qrcode; print(qrcode.__file__)\""
+        },
+        {
+          "command": "qrencode -m 4 -o margin-qr.png \"https://example.com\"",
+          "description": "Create a QR code with a four-module quiet zone.",
+          "usage": "qrencode -m 4 -o margin-qr.png \"https://example.com\"",
+          "example": "qrencode -m 4 -o margin-qr.png \"https://example.com\""
+        },
+        {
+          "command": "qrencode -v 5 -o version5-qr.png \"https://example.com\"",
+          "description": "Create a QR code using a fixed QR version when payload fits.",
+          "usage": "qrencode -v 5 -o version5-qr.png \"https://example.com\"",
+          "example": "qrencode -v 5 -o version5-qr.png \"https://example.com\""
+        },
+        {
+          "command": "qrencode -r payload.txt -o payload-qr.png",
+          "description": "Create a QR code from text stored in a file.",
+          "usage": "qrencode -r payload.txt -o payload-qr.png",
+          "example": "qrencode -r payload.txt -o payload-qr.png"
+        }
+      ]
+    }
+  ]
+}
