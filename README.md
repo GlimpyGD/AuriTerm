@@ -1,6 +1,6 @@
-# AuriTerm C++ Command Engine — 450-command edition
+# AuriTerm C++ Command Engine, added many commands yay
 
-A colorful, command-driven terminal environment for Termux.
+Rainbow Termux stuff that u can use the commands!
 
 Created by GlimpyGD.
 
