@@ -6,7 +6,7 @@ Created by GlimpyGD.
 
 ## Command Engine
 
-This project provides a searchable reference registry for 450 distinct command entries, covering:
+This project has:
 
 - C++
 - Python
@@ -19,7 +19,7 @@ This project provides a searchable reference registry for 450 distinct command e
 - Web hosting and deployment
 - QR codes
 
-## Termux API
+## Termux:API
 
 Install the Termux:API app to enable supported phone features.
 
